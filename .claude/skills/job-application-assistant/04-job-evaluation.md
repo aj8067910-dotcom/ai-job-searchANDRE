@@ -16,9 +16,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Segurança do Trabalho (NR-10, NR-35, NR-33, NR-12, NR-06, NR-01); documentação legal (PGR, GRO, PCMSO, LTCAT, APR, laudos de insalubridade/periculosidade); CIPA, brigada, DDS, investigação de acidentes; auditoria ISO 9001:2015; enfermagem do trabalho / saúde ocupacional
+**Moderate match areas:** gestão da qualidade e segurança do paciente; Power BI, Excel avançado, SoftExpert, indicadores/KPIs; treinamento/docência; enfermagem assistencial
+**Weak match areas:** inglês avançado; engenharia de segurança sênior; ferramentas/tecnologias fora do universo SST/saúde
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for?
@@ -30,9 +30,9 @@ Does work history align with what they're looking for?
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Téc. de Segurança do Trabalho no setor elétrico, telecom e eólico (Dínamo, Proxxima, TEN); consultoria em SST (RGestão); gestão QMSS
+**Moderate:** enfermagem do trabalho / saúde ocupacional; gestão da qualidade; docência/treinamento; pesquisa em saúde
+**Entry-level:** enfermagem assistencial hospitalar; funções de engenharia/gestão sênior de SST
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -47,10 +47,11 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
-- Frequent international travel: FLAG (discuss with user)
+André está **aberto a realocação nacional**, então localização raramente é eliminatória.
+- Jacobina/BA e região: PASS
+- Remoto ou híbrido: PASS
+- Outra cidade/estado com realocação: PASS (confirmar pacote de mudança/ajuda de custo)
+- Frequent international travel: FLAG (discutir com o usuário)
 
 ### 5. Career Alignment & Motivation (0-100)
 Does this role advance career goals and contain tasks that energize?
@@ -62,20 +63,20 @@ Does this role advance career goals and contain tasks that energize?
 | 40-59 | Decent job but doesn't build toward career goals |
 | 0-39 | Dead end or backwards step |
 
-**Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+**Career goals:** *[Inferido do perfil — revisar/ajustar com André]*
+- Consolidar-se como referência em SSO no setor elétrico/energia, unindo Segurança do Trabalho e Enfermagem do Trabalho
+- Evoluir de Técnico JR para posições plenas/coordenação de SST (e futuramente Técnico/Enfermeiro do Trabalho pleno)
+- Atuar em operações estruturadas com cultura de segurança forte; ganhar exposição nacional/multinacional
 
-**Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
-- Non-task factors: leadership style, department culture, company values, degree of autonomy
+**Motivation filter:** Avaliar não só se ele *consegue* fazer as tarefas, mas se elas o *energizam*. Considerar:
+- Tasks that energize: campo/inspeções, treinamento de equipes, construção de cultura de segurança, dados/indicadores, investigação de acidentes
+- Tasks that drain: *[Inferido — revisar]* funções puramente burocráticas sem contato com pessoas ou campo
+- Non-task factors: estilo de liderança, cultura do departamento, valores da empresa, grau de autonomia
 
-**Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+**Life situation alignment:** Considerar restrições pessoais:
+- **Security**: atualmente empregado (Dínamo); pode priorizar oportunidades com progressão e estabilidade — *confirmar expectativa salarial com André*
+- **Flexibility**: baseado em Jacobina/BA, aberto a realocação nacional
+- **Professional development**: valoriza formação contínua (várias especializações e certificações em andamento)
 
 ### 6. Salary Benchmark (Optional)
 

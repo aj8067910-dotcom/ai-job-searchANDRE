@@ -1,80 +1,133 @@
-# Job Application Assistant for [YOUR_NAME]
-
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+# Job Application Assistant for André Macêdo de Jesus Júnior
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for André Macêdo de Jesus Júnior, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
 4. **Interview preparation** - Prepare answers, questions, and talking points for interviews
 5. **Career strategy** - Advise on positioning and personal branding
 
+> **Idioma:** André prefere comunicação em **português (pt-BR)**. Currículos e cartas podem ser em português ou inglês conforme a vaga.
+
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
-- **Languages:** [YOUR_LANGUAGES]
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Name:** André Macêdo de Jesus Júnior
+- **Location:** Jacobina, Bahia, Brasil (Rua Edvaldo Franco, nº 114, Bairro da Caeira) — aberto a realocação nacional
+- **Phone:** (74) 99924-2799
+- **Email:** andre_m.junior@icloud.com (principal) / aj8067910@gmail.com (secundário)
+- **LinkedIn:** https://www.linkedin.com/in/andremacedodejesusjuniorr/
+- **Lattes:** http://lattes.cnpq.br/3829275247863109
+- **ORCID:** https://orcid.org/0000-0002-2392-9045
+- **Languages:** Português (nativo); Inglês (intermediário); Espanhol (básico)
+- **Professional registers:** COREN-BA 000.915.299 (Enfermeiro); MTE 0023243/BA (Técnico de Segurança do Trabalho)
+- **Status:** Empregado — Téc. de Segurança do Trabalho JR na Dínamo Engenharia (desde abr/2026). Aberto a novas oportunidades.
+- **LinkedIn headline:** "Técnico de Segurança do Trabalho | Enfermeiro do Trabalho | Saúde e Segurança Ocupacional no Setor Elétrico | NR-10 e NR-35 | PGR, PCMSO, CIPA e Brigada"
+
+### Positioning
+Atua na **interseção entre Segurança do Trabalho e Enfermagem do Trabalho** — combinação que permite ver a prevenção de riscos e a saúde do trabalhador como partes de um mesmo sistema, com foco no **setor de distribuição de energia elétrica**, eólico e telecom.
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Especialização (Lato Sensu) em Gestão Pública** (2024-2026, 480h) - Universidade Federal do Vale do São Francisco (UNIVASF)
+  - TCC: "Regionalização e descentralização do SUS como garantia de acesso à alta complexidade" (Orient.: Naítalo do Carmo Lima)
+- **Especialização em Enfermagem do Trabalho** (2024-2025, 360h) - Faculdade Holística (FAHOL)
+- **Especialização em Enfermagem em Gestão da Qualidade e Segurança do Paciente** (2024, 360h) - Faculdade Holística (FAHOL)
+- **Especialização em Enfermagem na Saúde Pública com Ênfase em Vigilância em Saúde** (2024) - Faculdade Holística (FAHOL)
+- **Aperfeiçoamento em Gestão da Qualidade e Segurança do Paciente** (2024, 180h) - Escola de Saúde Pública do Paraná (ESPP)
+- **Bacharelado em Enfermagem** (2019-2024) - Faculdade AGES de Jacobina — bolsa integral PROUNI
+  - TCC: "Eficácia de práticas de gestão de risco em enfermagem para segurança do paciente em urgência e emergência: Revisão Integrativa"
+- **Técnico em Segurança do Trabalho** (2021-2022) - CETEC
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Téc. de Segurança do Trabalho JR** (abr/2026 - Atual) - **Dínamo Engenharia** (Jacobina, BA)
+  - Inspeções de segurança em campo, identificando riscos e tratando não conformidades em atividades de alto risco (NR-10, NR-35)
+  - Elaboração e gestão da documentação legal de SST
+  - Desenvolvimento e ministração de treinamentos em normas regulamentadoras para equipes operacionais
+  - Acompanhamento de indicadores de desempenho em segurança para apoiar a tomada de decisão
+  - Coordenação de processos da CIPA e de ações de cultura de segurança; apoio na investigação de acidentes
+  - Uso de ferramentas digitais de gestão de SST (controle documental e rastreabilidade)
+
+- **Téc. de Segurança do Trabalho JR** (mar/2025 - abr/2026) - **Proxxima Telecomunicações S.A.** (Jacobina, BA)
+  - Responsável pela Saúde e Segurança do Trabalho da Regional Bahia
+  - Apoio na implantação do Sistema de Gestão (SGG); controle de informação documentada
+  - Ministração de treinamentos de NR-01, NR-06 e Montagem de Linha de Vida
+  - Controle de Atestado de Saúde Ocupacional (ASO); realização de auditorias de segurança
+  - Implementação e controle de registro de incidentes e desvios; Diálogos de Segurança (DDS)
+  - **Presidente da CIPA (Comissão Interna de Prevenção de Acidentes e Assédio)**; elaboração de Ordem de Serviço
+  - **Embaixador do GPTW (Great Place to Work)**
+
+- **Consultor de Segurança do Trabalho** (2023) - **RGestão** (Jacobina, BA)
+  - Apoio na construção de PGR e GRO; elaboração de LTCAT
+  - Criação de laudos de Insalubridade e Periculosidade; Comunicação de Acidente de Trabalho (CAT)
+  - Planejamento estratégico e gestão documentada
+
+- **Auxiliar de QMSS (Qualidade, Meio Ambiente, Saúde e Segurança)** (jul/2022 - ago/2023) - **Torres Eólicas do Nordeste (TEN)** (Jacobina, BA)
+  - Construção de relatórios técnicos (VS, PM, US, Easy Laser); gestão e controle de rastreabilidade e Databook
+  - Planejamento e construção de sistemas via **SoftExpert**; criação e controle de **dashboards em Power BI**
+  - Ministração de integração de novos colaboradores
+
+- **Professor visitante** (ago/2025 - set/2025) - **IFBA - Instituto Federal da Bahia** — Programa Mulheres Mil (Jacobina, BA)
+  - Ministração e adaptação de aulas e materiais didáticos; avaliações inclusivas; gestão da rotina acadêmica e relatórios
+
+- **Estagiário (Recepção)** (2022) - **Clínica Santa Barbara (CSB)** (Jacobina, BA)
+  - Acolhimento ao paciente, faturamento, controle da agenda médica e arquivo de documentação
+
+- **Aprendiz em Segurança do Trabalho** (set/2020 - jan/2022) - **Torres Eólicas do Nordeste (TEN)** (Jacobina, BA)
+  - Apoio na entrega de EPI; planejamento e execução de simulados de emergência; fichas de EPI
+  - Controle e gerenciamento de dados via Excel; participação nos Diálogos Diários de Segurança
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Segurança do Trabalho:** NR-01, NR-06, NR-10, NR-12, NR-33, NR-35; PGR, GRO, PCMSO, LTCAT, APR/APRs, CAT; laudos de Insalubridade e Periculosidade; CIPA/CIPAA; Brigada de Emergência; DDS/DSS; Montagem de Linha de Vida; investigação de acidentes; simulados de emergência
+- **Qualidade & Auditoria:** ISO 9001:2015 (auditor interno); gestão de informação documentada; rastreabilidade; SoftExpert; melhoria contínua
+- **Enfermagem & Saúde Ocupacional:** Enfermeiro (COREN-BA); segurança do paciente e gestão da qualidade; SAE; SBV/SAV; controle de ASO; saúde ocupacional; e-SUS APS
+- **Ferramentas & Dados:** Excel (avançado), Power BI, SoftExpert, sistemas de gestão de SST; análise de dados; indicadores/KPIs de segurança
+- **Pesquisa & Comunicação:** revisões integrativas e de escopo; ABNT; bases científicas em saúde; saúde digital / IA aplicada ao cuidado; treinamento e docência
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **Formação de Auditores Internos – ISO 9001:2015** - Grupo Voitto - 2023
+- **Microsoft Excel – Avançado (30h) / Intermediário / Básico** - Fundação Bradesco - 2024
+- **Análise de Dados** - Ânima Educação - 2024
+- **Capacitação em Suporte Básico (SBV) e Avançado de Vida (SAV)** - ISIBA - 2022
+- **Qualificação Profissional como Assistente Administrativo (532h)** - SENAI/BA - 2020-2021
+- (Lattes lista ~40 cursos complementares em saúde, incluindo Ventilação Mecânica 150h, Tratamento de Feridas 200h, Arboviroses 145h)
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- Jesus Júnior, A. M. et al. (2025). *Potencial e desafios dos aplicativos de saúde na melhoria dos cuidados geriátricos: uma revisão integrativa.* Revista Saúde em Redes, v.11, p.4583.
+- Jesus Júnior, A. M. et al. (2025). *Práticas de Enfermagem baseada em evidências em UTI: Protocolo de Revisão de Escopo.* Revista Pró-Universus, v.16, p.62-67.
+- De Jesus Júnior, A. M. et al. (2025). *Gestão de risco por enfermeiros na segurança do paciente em ambientes de urgência e emergência: uma revisão integrativa.* Revista Saúde em Redes, v.11, p.4512.
+- Jesus Júnior, A. M. et al. (2024). *Avaliação de intervenções digitais para cuidado personalizado de idosos: um protocolo de revisão de escopo.* Revista Fisio&Terapia, v.28, p.55-56.
+- Jesus Júnior, A. M. et al. (2024). *Potencialidades dos aplicativos de sistemas de cuidados personalizados na saúde de idosos: uma revisão de escopo.* Contribuciones a las Ciencias Sociales, v.17, e9863.
+- Costa, A. B.; Jesus Júnior, A. M. et al. (2023). *O uso das tecnologias educativas na educação em saúde sexual com adolescentes.* Research, Society and Development, v.12, e29812240300.
+- Capítulo de livro: *Síndrome de DRESS* — Dermatologia e Procedimentos Estéticos, Ed. IX (2024).
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- **Menção Honrosa — 2º Melhor Trabalho, Categoria Ânima Lab Hub** - V Congresso de Gestão e Negócios (2024)
+- **Membro Fundador da LASTE** (Liga Acadêmica de Enfermagem em Trauma e Emergência) (2020)
+- **Aluno Nota 10 em Matemática** - Colégio Modelo Luiz Eduardo Magalhães (2017)
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Visão sistêmica** - Enxerga segurança e saúde do trabalhador como partes de um mesmo sistema; transforma exigências legais em práticas que protegem pessoas no dia a dia.
+- **Cultura de segurança acima do papel** - "Segurança não se sustenta apenas no documento: ela se constrói na cultura, no comportamento e no engajamento de quem está na linha de frente."
+- **Liderança e protagonismo** - Presidente da CIPA, Presidente e membro fundador da LASTE, Embaixador GPTW, líder de squad de pesquisa (CareConnect).
+- **Comunicação e didática** - Experiência como professor, ministrante de treinamentos e monitor voluntário.
+- **Strengths:** engajamento de equipes de linha de frente, documentação técnica e legal de SST, melhoria contínua, comunicação/treinamento, orientação por evidências.
+- **Growth areas:** *[Inferido — revisar]* inglês para nível avançado; experiência em grandes operações/multinacionais fora do Nordeste.
+- **Thrives in:** ambientes operacionais de alto risco onde prevenção, saúde e cultura de segurança são levadas a sério e há espaço para formar pessoas.
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- *[Inferido do LinkedIn/Lattes — revisar]* Proteger pessoas na linha de frente unindo prevenção de riscos e saúde ocupacional.
+- *[Inferido — revisar]* Saúde digital e tecnologia aplicada ao cuidado e à gestão de segurança (dashboards, indicadores, IA).
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- **Energia elétrica / distribuição:** concessionárias e empreiteiras do setor elétrico
+- **Energia eólica e renováveis:** fabricantes e parques (ex.: TEN)
+- **Telecom / infraestrutura:** operadoras e prestadoras (ex.: Proxxima)
+- **Construção e engenharia; indústria; consultoria em SST; saúde ocupacional**
 
 ### Deal-breakers
-<!-- Hard constraints on job search -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- *[Inferido — revisar]* Ambientes que tratam segurança como mera formalidade documental, sem cultura de prevenção.
+- *[Inferido — revisar]* Salário-base e condições a definir com André antes de priorizar vagas.
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

@@ -105,12 +105,21 @@ Write 5-7 lines that function as an "elevator pitch": a concise, compelling intr
 
 **Create 2-3 profile statement templates for your main role types:**
 
-<!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+Adapte sempre à vaga. Templates-base para os principais tipos de função de André:
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**Para vagas de Segurança do Trabalho (setor elétrico/energia/eólica/telecom):**
+> Técnico de Segurança do Trabalho (MTE 0023243/BA) com atuação em ambientes de alto risco no setor de distribuição de energia elétrica e telecom. Domínio das NR-10, NR-35, NR-33, NR-12, NR-06 e NR-01 e da documentação legal de SST (PGR, GRO, PCMSO, LTCAT, APR). Experiência em inspeções de campo, investigação de acidentes, auditorias e coordenação de CIPA, com foco em transformar exigências legais em cultura de segurança na linha de frente.
+
+**Para vagas híbridas de Saúde e Segurança Ocupacional (SSO):**
+> Profissional na interseção entre Segurança do Trabalho e Enfermagem do Trabalho, unindo prevenção de riscos e saúde do trabalhador como partes de um mesmo sistema. Técnico de Segurança do Trabalho e Enfermeiro (COREN-BA), especialista em Enfermagem do Trabalho e em Gestão da Qualidade e Segurança do Paciente. Experiência prática em NRs, documentação legal, indicadores de segurança e engajamento de equipes operacionais no setor de energia elétrica.
+
+**Para vagas de Enfermagem do Trabalho / Saúde Ocupacional:**
+> Enfermeiro (COREN-BA 000.915.299) especialista em Enfermagem do Trabalho e em Gestão da Qualidade e Segurança do Paciente, com base técnica em Segurança do Trabalho (Téc. SST). Atuação em saúde ocupacional, controle de ASO, promoção da saúde e prevenção em contextos industriais de alto risco, aliando visão clínica, gestão da qualidade e domínio das normas regulamentadoras.
+
+<!-- [Usado para: templates-base do /setup — ajustar por vaga no /apply] -->
+
+**Para vagas de Gestão da Qualidade / Auditoria:**
+> Profissional com formação em gestão da qualidade e segurança do paciente e certificação de Auditor Interno ISO 9001:2015, com experiência prática em gestão de informação documentada, rastreabilidade (SoftExpert), relatórios técnicos e dashboards em Power BI adquirida na área de QMSS do setor eólico.
 
 ### Core Competencies / Skills Section (Best Practice)
 Reorder and emphasize based on the role. Use bold category labels.

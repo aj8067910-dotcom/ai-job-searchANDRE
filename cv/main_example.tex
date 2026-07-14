@@ -1,8 +1,7 @@
-%% Example CV - [YOUR_NAME]
+%% Example CV - André Macêdo de Jesus Júnior
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
 %% Compile with: lualatex main_example.tex
 %% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
@@ -18,24 +17,25 @@
 \renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
 
 \usepackage[utf8]{inputenc}
+\usepackage{needspace}
 \usepackage{hyperref}
 \hypersetup{
     colorlinks=true,
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={André Macêdo de Jesus Júnior - CV},
     pdfpagemode=FullScreen,
 }
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
 
 % personal data
-\name{[First]}{[Last]}
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+\name{André}{Macêdo de Jesus Júnior}
+\address{Jacobina, Bahia, Brasil}{}{}
+\phone[mobile]{+55 74 99924-2799}
+\email{andre\_m.junior@icloud.com}
+\extrainfo{COREN-BA 000.915.299 \textbullet{} MTE 0023243/BA \textbullet{} \href{https://www.linkedin.com/in/andremacedodejesusjuniorr/}{LinkedIn} \textbullet{} \href{http://lattes.cnpq.br/3829275247863109}{Lattes}}
 
 \begin{document}
 
@@ -46,25 +46,25 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{Profissional na interseção entre \textbf{Segurança do Trabalho} e \textbf{Enfermagem do Trabalho}, com atuação no setor de distribuição de energia elétrica, eólico e telecom. Técnico de Segurança do Trabalho (MTE) e Enfermeiro (COREN-BA), especialista em Enfermagem do Trabalho e em Gestão da Qualidade e Segurança do Paciente. Domínio das NR-10, NR-35, NR-33, NR-12, NR-06 e NR-01 e da documentação legal de SST, com foco em transformar exigências legais em cultura de segurança na linha de frente.}
 
 % ============================================================
 %     CORE COMPETENCIES
 % ============================================================
 
-\section{Core Competencies}
+\section{Competências}
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Normas Regulamentadoras}: NR-10, NR-35, NR-33, NR-12, NR-06, NR-01; trabalho em altura e em atividades de alto risco.
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Documentação legal de SST}: PGR, GRO, PCMSO, LTCAT, APR, CAT, Ordem de Serviço; laudos de Insalubridade e Periculosidade.
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Programas de segurança}: CIPA/CIPAA (presidência), Brigada de Emergência, DDS, Montagem de Linha de Vida, investigação de acidentes, simulados de emergência.
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{Qualidade \& Auditoria}: Auditor Interno ISO 9001:2015; gestão de informação documentada; rastreabilidade; SoftExpert; melhoria contínua.
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Dados \& Ferramentas}: Excel avançado, Power BI, indicadores/KPIs de segurança; saúde ocupacional e enfermagem do trabalho (COREN-BA).
 
 \end{itemize}
 
@@ -72,36 +72,56 @@
 %     PROFESSIONAL EXPERIENCE
 % ============================================================
 
-\section{Professional Experience}
+\section{Experiência Profissional}
 \vspace{3pt}
 \begin{itemize}
 
 % --- Most Recent Role ---
-\item{\cventry{[YYYY--Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{2026--Atual}{Téc. de Segurança do Trabalho JR}{Dínamo Engenharia}{Jacobina, BA}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1 - be specific, use numbers where possible]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
-    \item [Achievement or responsibility 4]
+    \item Inspeções de segurança em campo (NR-10, NR-35), identificando riscos e tratando não conformidades em atividades de alto risco.
+    \item Elaboração e gestão da documentação legal de SST; uso de ferramentas digitais para controle documental e rastreabilidade.
+    \item Desenvolvimento e ministração de treinamentos em normas regulamentadoras para equipes operacionais.
+    \item Coordenação de processos da CIPA e de ações de cultura de segurança; apoio na investigação de acidentes e em planos de ação.
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Previous Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{2025--2026}{Téc. de Segurança do Trabalho JR}{Proxxima Telecomunicações S.A.}{Jacobina, BA}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
+    \item Responsável pela Saúde e Segurança do Trabalho da Regional Bahia; apoio na implantação do Sistema de Gestão (SGG).
+    \item Presidente da CIPA e Embaixador do GPTW; condução de Diálogos de Segurança e treinamentos (NR-01, NR-06, Linha de Vida).
+    \item Controle de ASO, auditorias de segurança e registro de incidentes e desvios.
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Earlier Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{2023}{Consultor de Segurança do Trabalho}{RGestão}{Jacobina, BA}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
+    \item Apoio na construção de PGR e GRO; elaboração de LTCAT e de laudos de Insalubridade e Periculosidade.
+    \item Comunicação de Acidente de Trabalho (CAT); planejamento estratégico e gestão documentada.
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{2022--2023}{Auxiliar de QMSS}{Torres Eólicas do Nordeste (TEN)}{Jacobina, BA}{}{\vspace{1pt}
+\begin{itemize}
+    \item Planejamento e construção de sistemas via SoftExpert; gestão de rastreabilidade e Databook.
+    \item Criação e controle de dashboards em Power BI com indicadores de qualidade; ministração de integração.
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{2020--2022}{Aprendiz em Segurança do Trabalho}{Torres Eólicas do Nordeste (TEN)}{Jacobina, BA}{}{\vspace{1pt}
+\begin{itemize}
+    \item Apoio na entrega de EPI, simulados de emergência e controle de dados via Excel; participação nos Diálogos Diários de Segurança.
 \end{itemize}}}
 
 \end{itemize}
@@ -110,60 +130,77 @@
 %     EDUCATION
 % ============================================================
 
-\section{Education}
+\section{Formação Acadêmica}
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
+\needspace{4\baselineskip}
+\item{\cventry{2024--2026}{Especialização em Gestão Pública (480h)}{UNIVASF}{}{}{}}
 
-\vspace{3pt}
+\needspace{4\baselineskip}
+\item{\cventry{2024--2025}{Especialização em Enfermagem do Trabalho (360h)}{Faculdade Holística (FAHOL)}{}{}{}}
 
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
-}}
+\needspace{4\baselineskip}
+\item{\cventry{2024}{Especialização em Gestão da Qualidade e Segurança do Paciente (360h)}{Faculdade Holística (FAHOL)}{}{}{}}
 
+\needspace{4\baselineskip}
+\item{\cventry{2019--2024}{Bacharelado em Enfermagem (bolsa PROUNI)}{Faculdade AGES de Jacobina}{}{}{}}
+
+\needspace{4\baselineskip}
+\item{\cventry{2021--2022}{Técnico em Segurança do Trabalho}{CETEC}{}{}{}}
+
+\end{itemize}
+
+% ============================================================
+%     CERTIFICATIONS
+% ============================================================
+
+\section{Certificações}
+\vspace{1pt}
+\begin{itemize}
+\item Auditor Interno ISO 9001:2015 (Grupo Voitto); Microsoft Excel Avançado (Fundação Bradesco); SBV e SAV (ISIBA).
 \end{itemize}
 
 % ============================================================
 %     LANGUAGES
 % ============================================================
 
-\section{Languages}
+\section{Idiomas}
 \vspace{1pt}
 \begin{itemize}
-\item [Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).
+\item Português (nativo), Inglês (intermediário), Espanhol (básico).
 \end{itemize}
 
 % ============================================================
-%     PUBLICATIONS (optional)
+%     PUBLICATIONS (selection)
 % ============================================================
 
-\section{Publications}
+\section{Publicações (seleção)}
 \vspace{1pt}
 \begin{itemize}
-\item [Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}
+\item Jesus Júnior, A. M. et al. (2025). Gestão de risco por enfermeiros na segurança do paciente em ambientes de urgência e emergência: uma revisão integrativa. \textit{Revista Saúde em Redes}.
+\item Jesus Júnior, A. M. et al. (2025). Práticas de Enfermagem baseada em evidências em UTI: Protocolo de Revisão de Escopo. \textit{Revista Pró-Universus}.
 \end{itemize}
 
 % ============================================================
-%     HONORS AND AWARDS (optional)
+%     HONORS AND AWARDS
 % ============================================================
 
-\section{Honors and Awards}
+\section{Prêmios}
 \vspace{1pt}
 \begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item{\textbf{Menção Honrosa} -- 2º melhor trabalho, Categoria Ânima Lab Hub, V Congresso de Gestão e Negócios (2024).}
+\item{\textbf{Membro Fundador da LASTE} -- Liga Acadêmica de Enfermagem em Trauma e Emergência (2020).}
 \end{itemize}
 
 % ============================================================
 %     REFERENCES
 % ============================================================
 
-\section{References}
+\section{Referências}
 \vspace{1pt}
 \begin{itemize}
-\item{Available upon request.}
+\item{Disponíveis mediante solicitação.}
 \end{itemize}
 
 \end{document}
