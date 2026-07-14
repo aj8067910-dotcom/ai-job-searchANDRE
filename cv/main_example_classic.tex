@@ -1,0 +1,121 @@
+%% CV - André Macêdo de Jesus Júnior (moderncv, estilo "classic")
+%% Versão para comparação com main_example.tex (estilo "banking").
+%%
+%% Compilar (com publicações via BibTeX):
+%%   lualatex main_example_classic.tex
+%%   bibtex   main_example_classic
+%%   lualatex main_example_classic.tex
+%%   lualatex main_example_classic.tex
+%% (pdflatex pode falhar em MiKTeX moderno com erros de fontawesome5.)
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+\moderncvcolor{blue}
+\moderncvstyle{classic}
+
+% margens
+\usepackage[scale=0.80]{geometry}
+
+% carregamento de fontes: para lualatex/xelatex usar fontspec (não usar inputenc/fontenc)
+\ifxetexorluatex
+  \usepackage{fontspec}
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Ligatures=TeX}
+  \setmainfont{Latin Modern Roman}
+  \setsansfont{Latin Modern Sans}
+  \setmonofont{Latin Modern Mono}
+  \setmathfont{Latin Modern Math}
+\else
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\fi
+
+% idioma
+\usepackage[brazil]{babel}
+
+% dados pessoais
+\name{André}{Macêdo de Jesus Júnior}
+\title{Técnico de Segurança do Trabalho \textbar{} Enfermeiro do Trabalho}
+\address{Rua Edvaldo Franco, 114, Bairro da Caeira}{Jacobina, Bahia}{Brasil}
+\phone[mobile]{+55~74~99924-2799}
+\email{andre\_m.junior@icloud.com}
+\social[linkedin]{andremacedodejesusjuniorr}
+\social[orcid]{0000-0002-2392-9045}
+\extrainfo{COREN-BA 000.915.299 \textbullet{} MTE 0023243/BA \textbullet{} \href{http://lattes.cnpq.br/3829275247863109}{Currículo Lattes}}
+
+% rótulo das publicações
+\renewcommand*{\bibliographyitemlabel}{[\arabic{enumiv}]}
+\renewcommand{\refname}{Publicações}
+
+%----------------------------------------------------------------------------------
+%            conteúdo
+%----------------------------------------------------------------------------------
+\begin{document}
+\makecvtitle
+
+\section{Resumo}
+\cvitem{}{Profissional na interseção entre Segurança do Trabalho e Enfermagem do Trabalho, com atuação no setor de distribuição de energia elétrica, eólico e telecom. Domínio das NR-10, NR-35, NR-33, NR-12, NR-06 e NR-01 e da documentação legal de SST (PGR, GRO, PCMSO, LTCAT, APR), com foco em transformar exigências legais em cultura de segurança na linha de frente.}
+
+\section{Experiência Profissional}
+\cventry{2026--Atual}{Téc. de Segurança do Trabalho JR}{Dínamo Engenharia}{Jacobina, BA}{}{%
+\begin{itemize}
+\item Inspeções de segurança em campo (NR-10, NR-35), tratando não conformidades em atividades de alto risco.
+\item Elaboração e gestão da documentação legal de SST; controle documental e rastreabilidade.
+\item Treinamentos em normas regulamentadoras; coordenação da CIPA e de ações de cultura de segurança.
+\item Apoio na investigação de acidentes e em planos de ação corretivos/preventivos.
+\end{itemize}}
+\cventry{2025--2026}{Téc. de Segurança do Trabalho JR}{Proxxima Telecomunicações S.A.}{Jacobina, BA}{}{%
+\begin{itemize}
+\item Responsável pela SST da Regional Bahia; apoio na implantação do Sistema de Gestão (SGG).
+\item Presidente da CIPA e Embaixador do GPTW; Diálogos de Segurança e treinamentos (NR-01, NR-06, Linha de Vida).
+\item Controle de ASO, auditorias de segurança e registro de incidentes e desvios.
+\end{itemize}}
+\cventry{2023}{Consultor de Segurança do Trabalho}{RGestão}{Jacobina, BA}{}{%
+\begin{itemize}
+\item Apoio na construção de PGR e GRO; LTCAT e laudos de Insalubridade e Periculosidade; CAT.
+\end{itemize}}
+\cventry{2022--2023}{Auxiliar de QMSS}{Torres Eólicas do Nordeste (TEN)}{Jacobina, BA}{}{%
+\begin{itemize}
+\item Sistemas via SoftExpert; rastreabilidade e Databook; dashboards em Power BI com indicadores de qualidade.
+\end{itemize}}
+\cventry{2020--2022}{Aprendiz em Segurança do Trabalho}{Torres Eólicas do Nordeste (TEN)}{Jacobina, BA}{}{%
+\begin{itemize}
+\item Entrega de EPI, simulados de emergência, controle de dados via Excel e Diálogos Diários de Segurança.
+\end{itemize}}
+
+\section{Formação Acadêmica}
+\cventry{2024--2026}{Especialização em Gestão Pública (480h)}{UNIVASF}{}{}{}
+\cventry{2024--2025}{Especialização em Enfermagem do Trabalho (360h)}{Faculdade Holística (FAHOL)}{}{}{}
+\cventry{2024}{Especialização em Gestão da Qualidade e Segurança do Paciente (360h)}{Faculdade Holística (FAHOL)}{}{}{}
+\cventry{2019--2024}{Bacharelado em Enfermagem (bolsa PROUNI)}{Faculdade AGES de Jacobina}{}{}{}
+\cventry{2021--2022}{Técnico em Segurança do Trabalho}{CETEC}{}{}{}
+
+\section{Certificações}
+\cvitem{2023}{Auditor Interno ISO 9001:2015 --- Grupo Voitto}
+\cvitem{2024}{Microsoft Excel Avançado --- Fundação Bradesco}
+\cvitem{2022}{Suporte Básico (SBV) e Avançado de Vida (SAV) --- ISIBA}
+
+\section{Competências}
+\cvdoubleitem{Normas}{NR-10, NR-35, NR-33, NR-12, NR-06, NR-01}{Documentos}{PGR, GRO, PCMSO, LTCAT, APR, CAT}
+\cvdoubleitem{Programas}{CIPA, Brigada, DDS, Linha de Vida}{Qualidade}{ISO 9001:2015, SoftExpert, rastreabilidade}
+\cvdoubleitem{Dados}{Excel avançado, Power BI, KPIs}{Saúde}{Enfermagem do Trabalho (COREN-BA), ASO}
+
+\section{Idiomas}
+\cvitemwithcomment{Português}{Nativo}{}
+\cvitemwithcomment{Inglês}{Intermediário}{}
+\cvitemwithcomment{Espanhol}{Básico}{}
+
+\section{Prêmios}
+\cvitem{2024}{Menção Honrosa --- 2º melhor trabalho, Categoria Ânima Lab Hub, V Congresso de Gestão e Negócios.}
+\cvitem{2020}{Membro Fundador da LASTE --- Liga Acadêmica de Enfermagem em Trauma e Emergência.}
+
+% Publicações a partir do arquivo BibTeX
+\nocite{*}
+\bibliographystyle{plain}
+\bibliography{publications}
+
+\section{Referências}
+\cvitem{}{Disponíveis mediante solicitação.}
+
+\end{document}
