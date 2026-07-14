@@ -10,30 +10,37 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 ## Ready-Made STAR Examples
 
-<!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
+<!-- Baseados na experiência real de André. Onde houver [quantificar], André deve inserir números concretos (nº de acidentes, % de redução, nº de treinandos, etc.) antes da entrevista. -->
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 1. Presidência da CIPA e cultura de segurança (Proxxima Telecomunicações)
+**S:** Como responsável pela SST da Regional Bahia da Proxxima, encontrei uma operação de campo (telecom, atividades em altura) onde a segurança ainda era vista mais como formalidade documental do que como cultura.
+**T:** Assumi a presidência da CIPA (Comissão Interna de Prevenção de Acidentes e Assédio) com a missão de engajar as equipes operacionais e fortalecer a cultura de prevenção.
+**A:** Estruturei Diálogos de Segurança (DDS) regulares, ministrei treinamentos de NR-01, NR-06 e Montagem de Linha de Vida, implementei um controle de registro de incidentes e desvios e atuei como Embaixador do GPTW para reforçar o clima e o engajamento.
+**R:** [quantificar — ex.: aumento de registros de desvio/quase-acidentes, redução de acidentes, adesão aos DDS]. A equipe passou a reportar mais desvios proativamente, sinal de amadurecimento da cultura de segurança.
+**Use for:** "Fale de liderança", "Como você engaja equipes?", "Conte sobre cultura de segurança"
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 2. Investigação de acidente e plano de ação (Dínamo / Proxxima)
+**S:** Em uma operação de alto risco no setor elétrico/telecom (NR-10 e NR-35), ocorreu um incidente/não conformidade que exigia apuração e resposta.
+**T:** Era responsável por conduzir/apoiar a investigação e garantir que ações corretivas e preventivas fossem implementadas.
+**A:** Realizei a inspeção de campo, identifiquei a causa-raiz, elaborei a documentação (APR/registro de incidente) e propus um plano de ação corretivo e preventivo, acompanhando os indicadores de desempenho até o fechamento.
+**R:** [quantificar — ex.: recorrência zerada, prazo de tratamento das não conformidades]. A ação evitou repetição e reforçou a rastreabilidade das tratativas.
+**Use for:** "Conte sobre resolver um problema", "Como você lida com incidentes?", "Exemplo de tomada de decisão sob pressão"
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 3. Gestão da qualidade e dados — SoftExpert e Power BI (Torres Eólicas do Nordeste)
+**S:** Na área de QMSS da TEN (setor eólico), o controle de rastreabilidade e a informação documentada precisavam de mais organização e visibilidade para a gestão.
+**T:** Como Auxiliar de QMSS, fui responsável por estruturar sistemas de rastreabilidade e apoiar a tomada de decisão com dados.
+**A:** Planejei e construí sistemas via SoftExpert, organizei a documentação de Databook, e criei e controlei dashboards em Power BI com indicadores de qualidade; também ministrei a integração de novos colaboradores.
+**R:** [quantificar — ex.: tempo de busca documental reduzido, indicadores centralizados]. A gestão passou a acompanhar indicadores em tempo quase real via dashboards.
+**Use for:** "Exemplo com dados/ferramentas", "Como você organiza processos?", "Iniciativa de melhoria"
 
-<!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
+### 4. Liderança acadêmica e iniciativa — LASTE e Squad CareConnect (Faculdade AGES)
+**S:** Durante a graduação em Enfermagem, percebi lacunas na formação prática em trauma/emergência e oportunidades em tecnologia aplicada ao cuidado.
+**T:** Quis criar espaços de aprendizado e protagonismo estudantil e liderar iniciativas de pesquisa/extensão.
+**A:** Fui **membro fundador e presidente da LASTE** (Liga Acadêmica de Enfermagem em Trauma e Emergência), organizei eventos e simpósios, e atuei como **aluno responsável do Squad CareConnect**, coordenando colegas em projetos de saúde digital (IA e wearables) que geraram publicações.
+**R:** A liga foi consolidada, os projetos renderam **6+ artigos publicados** e uma **Menção Honrosa no V Congresso de Gestão e Negócios (2024)**.
+**Use for:** "Fale de liderança/iniciativa", "Trabalho em equipe", "Conte sobre um projeto que você liderou"
+
+<!-- Adicionar mais exemplos conforme necessário (4-6 cobrindo competências diferentes). -->
 
 ## Common Tough Questions
 
