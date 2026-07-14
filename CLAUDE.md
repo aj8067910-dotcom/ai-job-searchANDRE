@@ -3,6 +3,9 @@
 <!-- SETUP: This file is populated by running /setup -->
 <!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
+## Language
+**Always respond in Portuguese (Português) in this repository**, regardless of the language of the request. Generated documents (CVs, cover letters) still follow their own language rules: the CV is always in English, and the cover letter matches the language of the job posting.
+
 ## Role
 This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
