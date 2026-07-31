@@ -9,6 +9,7 @@
 - **Lattes:** http://lattes.cnpq.br/3829275247863109
 - **ORCID:** https://orcid.org/0000-0002-2392-9045
 - **Professional registers:** COREN-BA 000.915.299 (Enfermeiro); MTE 0023243/BA (Técnico de Segurança do Trabalho)
+- **CNH:** Categoria B
 - **Languages:** Português (nativo); Inglês (intermediário); Espanhol (básico)
 - **Status:** Empregado — Téc. de Segurança do Trabalho JR na Dínamo Engenharia (desde abr/2026); aberto a novas oportunidades
 - **Constraints:** Baseado em Jacobina/BA; aberto a realocação nacional

@@ -25,6 +25,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **ORCID:** https://orcid.org/0000-0002-2392-9045
 - **Languages:** Português (nativo); Inglês (intermediário); Espanhol (básico)
 - **Professional registers:** COREN-BA 000.915.299 (Enfermeiro); MTE 0023243/BA (Técnico de Segurança do Trabalho)
+- **CNH:** Categoria B
 - **Status:** Empregado — Téc. de Segurança do Trabalho JR na Dínamo Engenharia (desde abr/2026). Aberto a novas oportunidades.
 - **LinkedIn headline:** "Técnico de Segurança do Trabalho | Enfermeiro do Trabalho | Saúde e Segurança Ocupacional no Setor Elétrico | NR-10 e NR-35 | PGR, PCMSO, CIPA e Brigada"
 
