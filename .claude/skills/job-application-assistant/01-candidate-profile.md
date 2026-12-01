@@ -37,7 +37,8 @@ Profissional na **interseção entre Segurança do Trabalho e Enfermagem do Trab
 ### Téc. de Segurança do Trabalho - Support Mining (2026 - Atual) — emprego atual
 Jacobina, BA
 - Segurança do trabalho em operações de mineração (mina subterrânea); prevenção de riscos e cultura de segurança em ambiente de alto risco
-- *(Cargo exato, data de início e atividades detalhadas a confirmar com André)*
+- Integração e treinamentos iniciais da mineração concluídos: entrante de mina, abatimento de choco, câmara de refúgio, NR-35 (altura), NR-12 (máquinas) e NR-18 (construção)
+- *(Cargo exato, data de início e demais atividades a confirmar)*
 
 ### Téc. de Segurança do Trabalho JR - Dínamo Engenharia (abr/2026 - 2026)
 Jacobina, BA
@@ -96,9 +97,12 @@ Jacobina, BA
 ## Technical Skills
 
 ### Segurança do Trabalho
-- Normas: NR-01, NR-06, NR-10, NR-12, NR-33, NR-35
+- Normas: NR-01, NR-06, NR-10, NR-12, NR-18, NR-33, NR-35
 - Documentação legal: PGR, GRO, PCMSO, LTCAT, APR, CAT, Ordem de Serviço; laudos de Insalubridade e Periculosidade
 - Programas: CIPA/CIPAA (presidência), Brigada de Emergência, DDS/DSS, Montagem de Linha de Vida, simulados de emergência, investigação de acidentes
+
+### Mineração (mina subterrânea)
+- Integração de entrante de mina; abatimento de choco; câmara de refúgio; SST em ambiente subterrâneo de alto risco (Support Mining, 2026)
 
 ### Qualidade & Auditoria
 - ISO 9001:2015 (auditor interno); gestão de informação documentada; rastreabilidade; SoftExpert; melhoria contínua

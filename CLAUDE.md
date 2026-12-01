@@ -46,7 +46,8 @@ Atua na **interseção entre Segurança do Trabalho e Enfermagem do Trabalho** �
 ### Professional Experience
 - **Téc. de Segurança do Trabalho** (2026 - Atual) - **Support Mining** (Jacobina, BA) — *emprego atual*
   - Segurança do trabalho em operações de mineração (mina subterrânea), com prevenção de riscos e cultura de segurança em ambiente de alto risco
-  - *(Cargo exato, data de início e atividades detalhadas a confirmar com André)*
+  - **Integração e treinamentos iniciais da mineração concluídos:** entrante de mina, abatimento de choco, câmara de refúgio, NR-35 (altura), NR-12 (máquinas) e NR-18 (construção)
+  - *(Cargo exato, data de início e demais atividades a confirmar com André)*
 
 - **Téc. de Segurança do Trabalho JR** (abr/2026 - 2026) - **Dínamo Engenharia** (Jacobina, BA)
   - Inspeções de segurança em campo, identificando riscos e tratando não conformidades em atividades de alto risco (NR-10, NR-35)
@@ -86,13 +87,15 @@ Atua na **interseção entre Segurança do Trabalho e Enfermagem do Trabalho** �
   - Controle e gerenciamento de dados via Excel; participação nos Diálogos Diários de Segurança
 
 ### Technical Skills
-- **Segurança do Trabalho:** NR-01, NR-06, NR-10, NR-12, NR-33, NR-35; PGR, GRO, PCMSO, LTCAT, APR/APRs, CAT; laudos de Insalubridade e Periculosidade; CIPA/CIPAA; Brigada de Emergência; DDS/DSS; Montagem de Linha de Vida; investigação de acidentes; simulados de emergência
+- **Segurança do Trabalho:** NR-01, NR-06, NR-10, NR-12, NR-18, NR-33, NR-35; PGR, GRO, PCMSO, LTCAT, APR/APRs, CAT; laudos de Insalubridade e Periculosidade; CIPA/CIPAA; Brigada de Emergência; DDS/DSS; Montagem de Linha de Vida; investigação de acidentes; simulados de emergência
+- **Mineração (mina subterrânea):** integração de entrante de mina; abatimento de choco; câmara de refúgio; atuação em SST em ambiente subterrâneo de alto risco (Support Mining)
 - **Qualidade & Auditoria:** ISO 9001:2015 (auditor interno); gestão de informação documentada; rastreabilidade; SoftExpert; melhoria contínua
 - **Enfermagem & Saúde Ocupacional:** Enfermeiro (COREN-BA); segurança do paciente e gestão da qualidade; SAE; SBV/SAV; controle de ASO; saúde ocupacional; e-SUS APS
 - **Ferramentas & Dados:** Excel (avançado), Power BI, SoftExpert, sistemas de gestão de SST; análise de dados; indicadores/KPIs de segurança
 - **Pesquisa & Comunicação:** revisões integrativas e de escopo; ABNT; bases científicas em saúde; saúde digital / IA aplicada ao cuidado; treinamento e docência
 
 ### Certifications
+- **Treinamentos iniciais de mineração (integração Support Mining)** - 2026: entrante de mina, abatimento de choco, câmara de refúgio, NR-35, NR-12, NR-18
 - **Formação de Auditores Internos – ISO 9001:2015** - Grupo Voitto - 2023
 - **Microsoft Excel – Avançado (30h) / Intermediário / Básico** - Fundação Bradesco - 2024
 - **Análise de Dados** - Ânima Educação - 2024
