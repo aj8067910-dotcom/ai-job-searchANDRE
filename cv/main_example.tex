@@ -1,32 +1,23 @@
-%% Example CV - André Macêdo de Jesus Júnior
-%% Comprehensive overview of all competencies, experience, and achievements.
-%% Use as a master reference when tailoring role-specific CVs.
-%%
+%% CV MESTRE - André Macêdo de Jesus Júnior
+%% Visão abrangente e ATUAL de competências, experiência e formação.
+%% Fonte de referência para gerar CVs tailorizados por vaga.
 %% Compile with: lualatex main_example.tex
-%% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
+
+% hyperref é carregado pelo moderncv no fim do preâmbulo; passamos as opções de
+% link aqui para evitar "option clash".
+\PassOptionsToPackage{colorlinks=true,linkcolor=blue,urlcolor=blue,filecolor=magenta}{hyperref}
 
 \documentclass[11pt,a4paper,sans]{moderncv}
 \moderncvstyle{banking}
 \moderncvcolor{blue}
 
-% Force both first and last name AND section headings to render in moderncv
-% blue (color1). Default banking on lualatex+MiKTeX leaves these black, which
-% looks inconsistent with the rest of the blue accent scheme.
-\renewcommand*{\firstnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
-\renewcommand*{\lastnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
+% Nome e títulos de seção em azul (color1). Nesta versão do moderncv o nome é
+% estilizado por \namestyle (não \firstnamestyle/\lastnamestyle).
+\renewcommand*{\namestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
 \renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
 
 \usepackage[utf8]{inputenc}
 \usepackage{needspace}
-\usepackage{hyperref}
-\hypersetup{
-    colorlinks=true,
-    linkcolor=blue,
-    filecolor=magenta,
-    urlcolor=blue,
-    pdftitle={André Macêdo de Jesus Júnior - CV},
-    pdfpagemode=FullScreen,
-}
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
 
@@ -35,107 +26,102 @@
 \address{Jacobina, Bahia, Brasil}{}{}
 \phone[mobile]{+55 74 99924-2799}
 \email{andre\_m.junior@icloud.com}
-\extrainfo{COREN-BA 000.915.299 \textbullet{} MTE 0023243/BA \textbullet{} \href{https://www.linkedin.com/in/andremacedodejesusjuniorr/}{LinkedIn} \textbullet{} \href{http://lattes.cnpq.br/3829275247863109}{Lattes}}
+\extrainfo{MTE 0023243/BA \textbullet{} COREN-BA 000.915.299 \textbullet{} CNH B \textbullet{} \href{https://www.linkedin.com/in/andremacedodejesusjuniorr/}{LinkedIn} \textbullet{} \href{http://lattes.cnpq.br/3829275247863109}{Lattes}}
 
 \begin{document}
 
 \makecvtitle
 
 % ============================================================
-%     PROFILE STATEMENT
+%     PERFIL
 % ============================================================
 
 \vspace{6pt}
-\small{Profissional na interseção entre \textbf{Segurança do Trabalho} e \textbf{Enfermagem do Trabalho}, com atuação no setor de distribuição de energia elétrica, eólico e telecom. Técnico de Segurança do Trabalho (MTE) e Enfermeiro (COREN-BA), especialista em Enfermagem do Trabalho e em Gestão da Qualidade e Segurança do Paciente. Domínio das NR-10, NR-35, NR-33, NR-12, NR-06 e NR-01 e da documentação legal de SST, com foco em transformar exigências legais em cultura de segurança na linha de frente.}
+\small{Técnico de Segurança do Trabalho (MTE 0023243/BA) e Enfermeiro (COREN-BA), atuando na interseção entre \textbf{Segurança do Trabalho} e \textbf{Enfermagem do Trabalho}. Atualmente na \textbf{Support Mining}, em operações de \textbf{mineração subterrânea} de alto risco. Domínio das NR-10, NR-35, NR-33, NR-12, NR-18, NR-06 e NR-01, da documentação legal de SST e de treinamentos de mineração (entrante de mina, abatimento de choco, câmara de refúgio), com foco em transformar exigências legais em cultura de segurança na linha de frente.}
 
 % ============================================================
-%     CORE COMPETENCIES
+%     COMPETÊNCIAS
 % ============================================================
 
 \section{Competências}
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{Normas Regulamentadoras}: NR-10, NR-35, NR-33, NR-12, NR-06, NR-01; trabalho em altura e em atividades de alto risco.
+\item \textbf{Normas Regulamentadoras}: NR-10, NR-35, NR-33, NR-12, NR-18, NR-06, NR-01; trabalho em altura, espaço confinado e atividades de alto risco.
+
+\item \textbf{Mineração subterrânea}: integração de entrante de mina, abatimento de choco e câmara de refúgio; SST em ambiente subterrâneo.
 
 \item \textbf{Documentação legal de SST}: PGR, GRO, PCMSO, LTCAT, APR, CAT, Ordem de Serviço; laudos de Insalubridade e Periculosidade.
 
-\item \textbf{Programas de segurança}: CIPA/CIPAA (presidência), Brigada de Emergência, DDS, Montagem de Linha de Vida, investigação de acidentes, simulados de emergência.
+\item \textbf{Prevenção \& cultura}: CIPA/CIPAA (presidência), Brigada de Emergência, DDS, investigação de acidentes e simulados; controle de EPI/EPC; indicadores/KPIs.
 
-\item \textbf{Qualidade \& Auditoria}: Auditor Interno ISO 9001:2015; gestão de informação documentada; rastreabilidade; SoftExpert; melhoria contínua.
-
-\item \textbf{Dados \& Ferramentas}: Excel avançado, Power BI, indicadores/KPIs de segurança; saúde ocupacional e enfermagem do trabalho (COREN-BA).
+\item \textbf{Qualidade, dados \& saúde ocupacional}: Auditor Interno ISO 9001:2015; SoftExpert, Excel avançado e Power BI; Enfermeiro do Trabalho, controle de ASO, SBV e SAV.
 
 \end{itemize}
 
 % ============================================================
-%     PROFESSIONAL EXPERIENCE
+%     EXPERIÊNCIA PROFISSIONAL
 % ============================================================
 
 \section{Experiência Profissional}
 \vspace{3pt}
 \begin{itemize}
 
-% --- Most Recent Role ---
 \needspace{5\baselineskip}
-\item{\cventry{2026--Atual}{Téc. de Segurança do Trabalho JR}{Dínamo Engenharia}{Jacobina, BA}{}{\vspace{1pt}
+\item{\cventry{2026--Atual}{Téc. de Segurança do Trabalho}{Support Mining}{Jacobina, BA}{}{\vspace{1pt}
 \begin{itemize}
-    \item Inspeções de segurança em campo (NR-10, NR-35), identificando riscos e tratando não conformidades em atividades de alto risco.
-    \item Elaboração e gestão da documentação legal de SST; uso de ferramentas digitais para controle documental e rastreabilidade.
-    \item Desenvolvimento e ministração de treinamentos em normas regulamentadoras para equipes operacionais.
-    \item Coordenação de processos da CIPA e de ações de cultura de segurança; apoio na investigação de acidentes e em planos de ação.
+    \item Segurança do trabalho em operações de mineração subterrânea, com prevenção de riscos e cultura de segurança em ambiente de alto risco.
+    \item Integração e treinamentos iniciais de mina concluídos: entrante de mina, abatimento de choco, câmara de refúgio, NR-35, NR-12 e NR-18.
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Previous Role ---
+\needspace{5\baselineskip}
+\item{\cventry{2026}{Téc. de Segurança do Trabalho JR}{Dínamo Engenharia}{Jacobina, BA}{}{\vspace{1pt}
+\begin{itemize}
+    \item Inspeções de segurança em campo em atividades de alto risco (NR-10 e NR-35); investigação de acidentes e indicadores.
+    \item Ministração de treinamentos; coordenação de CIPA e gestão da documentação legal de SST.
+\end{itemize}}}
+
+\vspace{3pt}
+
 \needspace{5\baselineskip}
 \item{\cventry{2025--2026}{Téc. de Segurança do Trabalho JR}{Proxxima Telecomunicações S.A.}{Jacobina, BA}{}{\vspace{1pt}
 \begin{itemize}
-    \item Responsável pela Saúde e Segurança do Trabalho da Regional Bahia; apoio na implantação do Sistema de Gestão (SGG).
-    \item Presidente da CIPA e Embaixador do GPTW; condução de Diálogos de Segurança e treinamentos (NR-01, NR-06, Linha de Vida).
-    \item Controle de ASO, auditorias de segurança e registro de incidentes e desvios.
+    \item Responsável pela SST da Regional Bahia; Presidente da CIPA e Embaixador do GPTW.
+    \item DDS e treinamentos (NR-01, NR-06, Montagem de Linha de Vida); controle de ASO, auditorias e registro de incidentes.
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Earlier Role ---
 \needspace{5\baselineskip}
 \item{\cventry{2023}{Consultor de Segurança do Trabalho}{RGestão}{Jacobina, BA}{}{\vspace{1pt}
 \begin{itemize}
-    \item Apoio na construção de PGR e GRO; elaboração de LTCAT e de laudos de Insalubridade e Periculosidade.
-    \item Comunicação de Acidente de Trabalho (CAT); planejamento estratégico e gestão documentada.
+    \item Elaboração de PGR, GRO, LTCAT e laudos de Insalubridade e Periculosidade; CAT e relatórios técnicos.
 \end{itemize}}}
 
 \vspace{3pt}
 
 \needspace{5\baselineskip}
-\item{\cventry{2022--2023}{Auxiliar de QMSS}{Torres Eólicas do Nordeste (TEN)}{Jacobina, BA}{}{\vspace{1pt}
+\item{\cventry{2020--2023}{Aprendiz e Auxiliar de QMSS}{Torres Eólicas do Nordeste (TEN)}{Jacobina, BA}{}{\vspace{1pt}
 \begin{itemize}
-    \item Planejamento e construção de sistemas via SoftExpert; gestão de rastreabilidade e Databook.
-    \item Criação e controle de dashboards em Power BI com indicadores de qualidade; ministração de integração.
-\end{itemize}}}
-
-\vspace{3pt}
-
-\needspace{5\baselineskip}
-\item{\cventry{2020--2022}{Aprendiz em Segurança do Trabalho}{Torres Eólicas do Nordeste (TEN)}{Jacobina, BA}{}{\vspace{1pt}
-\begin{itemize}
-    \item Apoio na entrega de EPI, simulados de emergência e controle de dados via Excel; participação nos Diálogos Diários de Segurança.
+    \item Entrega e controle de EPIs e fichas; simulados de emergência e DDS; gestão de QMSS (qualidade e meio ambiente).
+    \item Rastreabilidade e Databook via SoftExpert; dashboards em Power BI e integração de novos colaboradores.
 \end{itemize}}}
 
 \end{itemize}
 
 % ============================================================
-%     EDUCATION
+%     FORMAÇÃO ACADÊMICA
 % ============================================================
 
+\needspace{6\baselineskip}
 \section{Formação Acadêmica}
 \vspace{1pt}
 \begin{itemize}
 
 \needspace{4\baselineskip}
-\item{\cventry{2024--2026}{Especialização em Gestão Pública (480h)}{UNIVASF}{}{}{}}
+\item{\cventry{2021--2022}{Técnico em Segurança do Trabalho}{CETEC}{}{}{}}
 
 \needspace{4\baselineskip}
 \item{\cventry{2024--2025}{Especialização em Enfermagem do Trabalho (360h)}{Faculdade Holística (FAHOL)}{}{}{}}
@@ -147,22 +133,22 @@
 \item{\cventry{2019--2024}{Bacharelado em Enfermagem (bolsa PROUNI)}{Faculdade AGES de Jacobina}{}{}{}}
 
 \needspace{4\baselineskip}
-\item{\cventry{2021--2022}{Técnico em Segurança do Trabalho}{CETEC}{}{}{}}
+\item{\cventry{2024--2026}{Especialização em Gestão Pública (480h)}{UNIVASF}{}{}{}}
 
 \end{itemize}
 
 % ============================================================
-%     CERTIFICATIONS
+%     CERTIFICAÇÕES
 % ============================================================
 
 \section{Certificações}
 \vspace{1pt}
 \begin{itemize}
-\item Auditor Interno ISO 9001:2015 (Grupo Voitto); Microsoft Excel Avançado (Fundação Bradesco); SBV e SAV (ISIBA).
+\item Treinamentos de mineração (entrante de mina, abatimento de choco, câmara de refúgio); Auditor Interno ISO 9001:2015 (Grupo Voitto); SBV e SAV (ISIBA); Microsoft Excel Avançado (Fundação Bradesco).
 \end{itemize}
 
 % ============================================================
-%     LANGUAGES
+%     IDIOMAS
 % ============================================================
 
 \section{Idiomas}
@@ -172,29 +158,7 @@
 \end{itemize}
 
 % ============================================================
-%     PUBLICATIONS (selection)
-% ============================================================
-
-\section{Publicações (seleção)}
-\vspace{1pt}
-\begin{itemize}
-\item Jesus Júnior, A. M. et al. (2025). Gestão de risco por enfermeiros na segurança do paciente em ambientes de urgência e emergência: uma revisão integrativa. \textit{Revista Saúde em Redes}.
-\item Jesus Júnior, A. M. et al. (2025). Práticas de Enfermagem baseada em evidências em UTI: Protocolo de Revisão de Escopo. \textit{Revista Pró-Universus}.
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS
-% ============================================================
-
-\section{Prêmios}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{Menção Honrosa} -- 2º melhor trabalho, Categoria Ânima Lab Hub, V Congresso de Gestão e Negócios (2024).}
-\item{\textbf{Membro Fundador da LASTE} -- Liga Acadêmica de Enfermagem em Trauma e Emergência (2020).}
-\end{itemize}
-
-% ============================================================
-%     REFERENCES
+%     REFERÊNCIAS
 % ============================================================
 
 \section{Referências}
