@@ -27,7 +27,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Professional registers:** COREN-BA 000.915.299 (Enfermeiro); MTE 0023243/BA (Técnico de Segurança do Trabalho)
 - **CNH:** Categoria B
 - **Status:** Empregado — Téc. de Segurança do Trabalho na **Support Mining** (Jacobina/BA, operações de mineração / mina subterrânea), emprego atual. Aberto a novas oportunidades. *(Data de início, cargo exato e atividades a confirmar com André.)*
-- **LinkedIn headline:** "Técnico de Segurança do Trabalho | Enfermeiro do Trabalho | Saúde e Segurança Ocupacional no Setor Elétrico | NR-10 e NR-35 | PGR, PCMSO, CIPA e Brigada"
+- **LinkedIn headline:** "Técnico de Segurança do Trabalho | Enfermeiro do Trabalho | Saúde e Segurança Ocupacional na Mineração | NR-35, NR-33, NR-12 e NR-18 | PGR, PCMSO, CIPA e Brigada"
 
 ### Positioning
 Atua na **interseção entre Segurança do Trabalho e Enfermagem do Trabalho** — combinação que permite ver a prevenção de riscos e a saúde do trabalhador como partes de um mesmo sistema, com foco no **setor de distribuição de energia elétrica**, eólico e telecom.
