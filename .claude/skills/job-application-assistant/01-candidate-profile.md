@@ -11,7 +11,7 @@
 - **Professional registers:** COREN-BA 000.915.299 (Enfermeiro); MTE 0023243/BA (Técnico de Segurança do Trabalho)
 - **CNH:** Categoria B
 - **Languages:** Português (nativo); Inglês (intermediário); Espanhol (básico)
-- **Status:** Empregado — Téc. de Segurança do Trabalho JR na Dínamo Engenharia (desde abr/2026); aberto a novas oportunidades
+- **Status:** Empregado — Téc. de Segurança do Trabalho na **Support Mining** (Jacobina/BA, operações de mineração / mina subterrânea), emprego atual; aberto a novas oportunidades. *(Data de início, cargo exato e atividades a confirmar.)*
 - **Constraints:** Baseado em Jacobina/BA; aberto a realocação nacional
 
 ## Positioning
@@ -34,7 +34,12 @@ Profissional na **interseção entre Segurança do Trabalho e Enfermagem do Trab
 
 ## Professional Experience
 
-### Téc. de Segurança do Trabalho JR - Dínamo Engenharia (abr/2026 - Atual)
+### Téc. de Segurança do Trabalho - Support Mining (2026 - Atual) — emprego atual
+Jacobina, BA
+- Segurança do trabalho em operações de mineração (mina subterrânea); prevenção de riscos e cultura de segurança em ambiente de alto risco
+- *(Cargo exato, data de início e atividades detalhadas a confirmar com André)*
+
+### Téc. de Segurança do Trabalho JR - Dínamo Engenharia (abr/2026 - 2026)
 Jacobina, BA
 - Inspeções de segurança em campo, identificando riscos e tratando não conformidades em atividades de alto risco (NR-10, NR-35)
 - Elaboração e gestão da documentação legal de SST

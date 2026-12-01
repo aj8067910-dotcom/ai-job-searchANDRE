@@ -26,7 +26,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Languages:** Português (nativo); Inglês (intermediário); Espanhol (básico)
 - **Professional registers:** COREN-BA 000.915.299 (Enfermeiro); MTE 0023243/BA (Técnico de Segurança do Trabalho)
 - **CNH:** Categoria B
-- **Status:** Empregado — Téc. de Segurança do Trabalho JR na Dínamo Engenharia (desde abr/2026). Aberto a novas oportunidades.
+- **Status:** Empregado — Téc. de Segurança do Trabalho na **Support Mining** (Jacobina/BA, operações de mineração / mina subterrânea), emprego atual. Aberto a novas oportunidades. *(Data de início, cargo exato e atividades a confirmar com André.)*
 - **LinkedIn headline:** "Técnico de Segurança do Trabalho | Enfermeiro do Trabalho | Saúde e Segurança Ocupacional no Setor Elétrico | NR-10 e NR-35 | PGR, PCMSO, CIPA e Brigada"
 
 ### Positioning
@@ -44,7 +44,11 @@ Atua na **interseção entre Segurança do Trabalho e Enfermagem do Trabalho** �
 - **Técnico em Segurança do Trabalho** (2021-2022) - CETEC
 
 ### Professional Experience
-- **Téc. de Segurança do Trabalho JR** (abr/2026 - Atual) - **Dínamo Engenharia** (Jacobina, BA)
+- **Téc. de Segurança do Trabalho** (2026 - Atual) - **Support Mining** (Jacobina, BA) — *emprego atual*
+  - Segurança do trabalho em operações de mineração (mina subterrânea), com prevenção de riscos e cultura de segurança em ambiente de alto risco
+  - *(Cargo exato, data de início e atividades detalhadas a confirmar com André)*
+
+- **Téc. de Segurança do Trabalho JR** (abr/2026 - 2026) - **Dínamo Engenharia** (Jacobina, BA)
   - Inspeções de segurança em campo, identificando riscos e tratando não conformidades em atividades de alto risco (NR-10, NR-35)
   - Elaboração e gestão da documentação legal de SST
   - Desenvolvimento e ministração de treinamentos em normas regulamentadoras para equipes operacionais
